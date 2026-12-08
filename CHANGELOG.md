@@ -1,12 +1,28 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/taxonomy-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.1-alpha - 2026-12-08
+
+### Changed
+
+- Requires the latest minor of each dependency (`doctrine/orm` 3.8, `doctrine/dbal` 4.6), and of each development
+  requirement (`doctrine/doctrine-bundle` 3.4, `doctrine/persistence` 4.2, `symfony/translation-contracts` 3.8).
+
+### Security
+
+- `DoctrineTaxonomyRepository::branchIds()` names the escape character of its `LIKE`, `!`, and escapes it with the
+  wildcards: the backslashes it added meant nothing to SQLite, which has no escape character by default, so that a path
+  holding `_` or `%` found no branch there. The bundle's identifiers are UUIDs, which hold none of them; a path no
+  longer depends on it.
+
 ## 0.2.0-alpha - 2026-11-18
 
-The next version is 0.2.0-alpha: the keys of the tags, categories and assignments compare byte by byte on MySQL and
+The keys of the tags, categories and assignments compare byte by byte on MySQL and
 MariaDB. See [Upgrading from 0.1](doc/installation.md#upgrading-from-01).
 
 ### Added
