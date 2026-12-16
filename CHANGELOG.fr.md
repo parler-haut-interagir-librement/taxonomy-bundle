@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=3d58f53b9e10f8ce425773b0c0301d191b412bfc56abd392af99c855ba9f083c -->
+<!-- phil-dev source-sha256=1d920f8bb6f27bc2c0d5806db3528a2192af469507d0a386cedbc66d78202f37 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,14 @@ Tous les changements notables de `phil/taxonomy-bundle` sont consignés dans ce 
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.2.2-alpha - 2026-12-16
 
-La prochaine version est la 0.2.1-alpha.
+### Sécurité
+
+- Exige `symfony/form` en 8.2.2 : les versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur les versions
+  antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/form` `CVE-2026-151734` et `CVE-2026-149616`.
+
+## 0.2.1-alpha - 2026-12-08
 
 ### Modifié
 
